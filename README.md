@@ -106,7 +106,7 @@ By the end of this module, participants will be able to:
 **Questions can be submitted to the _help_ channel on Slack**
 
 * Technical Facilitator: 
-  * [Rogelio Cuevas](https://https://www.linkedin.com/in/cuevasr/)
+  * [Rogelio Cuevas](https://www.linkedin.com/in/cuevasr/)
   
 * Learning Support: 
 
